@@ -30,3 +30,9 @@ I’m responsible for the changes and support for these builds. They’re indepe
 4. Select **Play**. For future builds, open **Updates** on the launcher’s Home screen. Back up your saves before changing versions.
 
 **Found a problem with this fork?** Please [report it here](https://github.com/Peaap/ChronicleTwo-Releases/issues) so I can investigate it without adding work for the upstream maintainers. Include your build version, where you were in the game and how to reproduce the issue. Please leave disc images, extracted assets and personal information out of public reports.
+
+## Ownership and notices
+
+[My rights notice](LICENSE.md) applies only to original material I personally authored and own. All other contributors retain their own rights.
+
+[Attribution and thanks](ATTRIBUTION.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Playtest disclaimer](DISCLAIMER.md)
