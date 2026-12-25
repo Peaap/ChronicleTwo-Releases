@@ -2,9 +2,11 @@
 
 **[TheMoonPeople and the Chronicle Two contributors](https://github.com/TheMoonPeople/ChronicleTwo) created the decompilation of *Dark Chronicle* and the native PC port this fork builds on.** If you're looking for the original project, its source code or its development progress, please start there.
 
-I’m [Peaap](https://github.com/Peaap), and **my work on this fork is exclusively for Windows**. I use it to experiment with changes to how *Dark Chronicle* plays and to add features I’ve always wanted to try. So far, that’s included native 60 Hz gameplay, full 360° analog movement, widescreen menus and a Windows launcher.
+I’m [Peaap](https://github.com/Peaap), and I’m working exclusively on the Windows side of things. Dark Chronicle is a game I’ve always enjoyed, and having the opportunity to dig into how it works has given me an excuse to try out ideas I’ve had for years.
 
-This is a long-term hobby for me. I enjoy tinkering with the game as much as I enjoy playing it. My goal is to keep the feel of the PS2 original while making a version I’ll enjoy coming back to for years. I’m grateful to the people who made that possible.
+Some of those ideas involve improving how the game runs on modern hardware, while others are just me experimenting with gameplay changes, quality-of-life improvements, and entirely new features. Some will stick, others probably won't.
+
+This is very much a personal project that I intend to keep working on for my own enjoyment. I’m sharing these builds with friends and anyone else interested in following along. I have a lot of respect for the people behind the original decompilation and PC port, and none of this would be possible without their work.
 
 ## Credits and thanks
 
