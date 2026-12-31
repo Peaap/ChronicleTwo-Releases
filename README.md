@@ -26,8 +26,10 @@ I’m responsible for the changes and support for these builds. They’re indepe
 
 1. Open [Releases](https://github.com/Peaap/ChronicleTwo-Releases/releases) and download the full **Windows Playtest ZIP** linked in the release notes. The smaller archives are for the updater.
 2. Extract the entire ZIP and open `DarkChronicle.Launcher.exe`.
-3. Choose **Set up** and select your own European PAL *Dark Chronicle* ISO (`SCES-51190`). The retail disc image and extracted game data are excluded.
-4. Select **Play**. For future builds, open **Updates** on the launcher’s Home screen. Back up your saves before changing versions.
+3. If prompted, select your own European PAL *Dark Chronicle* ISO (`SCES-51190`) or point setup to your existing game data. The download excludes the retail disc image and extracted game data.
+4. Choose **New Game** or **Continue** on the title screen.
+
+**Already playing?** Back up your saves first. On preview.4, open **Updates** in the old launcher and choose **Playtest**. From preview.5 onward, use **Information → Updates** in the lower left of Home. Your existing shortcut still works.
 
 **Found a problem with this fork?** Please [report it here](https://github.com/Peaap/ChronicleTwo-Releases/issues) so I can investigate it without adding work for the upstream maintainers. Include your build version, where you were in the game and how to reproduce the issue. Please leave disc images, extracted assets and personal information out of public reports.
 
