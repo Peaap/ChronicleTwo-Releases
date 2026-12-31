@@ -18,9 +18,11 @@ Special thanks to Adubbz, carrdylan52, drkm9743, SirFancyBacon and everyone who 
 
 ## About these releases
 
-I keep my development forks private while I work on them. **This repository is public** so playtesters can download builds, read release notes and receive launcher updates. Anyone with the link can download the builds. GitHub’s automatic source archives contain only the files in this releases repository.
+I keep my development forks private while I work on them. **This repository is public** so playtesters can download builds, read release notes and receive updates in the game. Anyone with the link can download the builds. GitHub’s automatic source archives contain only the files in this releases repository.
 
 I’m responsible for the changes and support for these builds. They’re independent of the upstream team and have no official affiliation with LEVEL-5 or Sony Interactive Entertainment.
+
+[Version history](CHANGELOG.md) · [Terms and privacy](https://peaap.github.io/ChronicleTwo-Policies/)
 
 ## Playtesting
 
@@ -31,7 +33,7 @@ I’m responsible for the changes and support for these builds. They’re indepe
 
 **Already playing?** Back up your saves first. On preview.4, open **Updates** in the old launcher and choose **Playtest**. From preview.5 onward, use **Information → Updates** in the lower left of Home. Your existing shortcut still works.
 
-**Found a problem with this fork?** Please [report it here](https://github.com/Peaap/ChronicleTwo-Releases/issues) so I can investigate it without adding work for the upstream maintainers. Include your build version, where you were in the game and how to reproduce the issue. Please leave disc images, extracted assets and personal information out of public reports.
+**Found a problem with this fork?** Please [report it here](https://github.com/Peaap/ChronicleTwo-Releases/issues/new/choose) so I can investigate it without adding work for the upstream maintainers. Include your build version, where you were in the game and how to reproduce the issue. Please leave disc images, extracted assets and personal information out of public reports.
 
 ## Ownership and notices
 
